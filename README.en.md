@@ -18,6 +18,7 @@ Matthew, Mark, Luke, and John in one continuous account, in Korean and English. 
 | [`data/ko.json`](data/ko.json), [`data/ko-easy.json`](data/ko-easy.json), [`data/en.json`](data/en.json) | Data for apps |
 | [`data/ko.marked.md`](data/ko.marked.md), [`data/ko-easy.marked.md`](data/ko-easy.marked.md) | Korean manuscripts with markers for selectable terms |
 | [`data/terms.json`](data/terms.json) | List of selectable terms |
+| [`data/references.json`](data/references.json) | Index from the chapters and verses of the four Gospels to the verses of this book |
 | [`data/README.md`](data/README.md) | Data format (in Korean) |
 
 The work has a prologue and twelve parts, with 181 sections and 3,071 verses. `5.12.4` means part 5, section 12, verse 4.

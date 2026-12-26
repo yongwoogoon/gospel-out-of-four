@@ -18,6 +18,7 @@
 | [`data/ko.json`](data/ko.json), [`data/ko-easy.json`](data/ko-easy.json), [`data/en.json`](data/en.json) | 앱용 데이터 |
 | [`data/ko.marked.md`](data/ko.marked.md), [`data/ko-easy.marked.md`](data/ko-easy.marked.md) | 용어 선택 표시를 넣은 전통 본문과 쉬운말 본문 원고 |
 | [`data/terms.json`](data/terms.json) | 선택할 수 있는 용어 목록 |
+| [`data/references.json`](data/references.json) | 네 복음서의 장절이 이 책의 어느 절에 있는지 찾는 대조표 |
 | [`data/README.md`](data/README.md) | 데이터 형식 설명 |
 
 서두와 열두 부, 181단락, 3,071절로 되어 있습니다. `5.12.4`는 5부 12단락 4절을 가리킵니다.
